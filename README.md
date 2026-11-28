@@ -10,23 +10,17 @@
 
 <br>
 
-I'm a developer from India who learns by shipping. Most of what's on this account started as a question, like *can I run an election on a blockchain?* or *can a camera take attendance?*, and turned into a working project. Lately that means full-stack web products, built end to end: database, payments, email and the interface people actually use.
+I'm a developer from India who learns by shipping. Most of what's on this account started as a question, like *can I run an election on a blockchain?* or *can a camera take attendance?*, and turned into a working project. Lately that means complete products, built end to end, from the data layer to the interface people actually use.
 
 ## Now building
 
-### SITENOA
+### DayMark
 
-A template-driven website builder, built as a SaaS. You pick one of **14 designed templates** across 7 categories, fill in your own content in a structured editor, adjust colours, fonts and sections, and publish to a public URL. Published sites collect RSVPs, enquiries, table reservations and event registrations into the owner's dashboard.
+A calm, local-first Android app for the whole day: habits, goals with milestones, a diary and notes, in one place. Nothing leaves the phone. The design is built around woven thread, so every check-in weaves another day into the cloth.
 
-It's deliberately *not* a free-form page builder: you edit inside designed sections, so the result always looks finished.
+It's still in progress, and a few details stay under wraps until it ships.
 
-- **Two-panel editor** with live preview, undo history and a section library of 25 section types
-- **Postgres with row-level security** doing the business rules, plus custom domains, admin panel and billing
-- **Tested at every layer:** unit tests, database tests against the real migrations, and Playwright end-to-end
-
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Supabase` `Postgres + RLS` `Razorpay` `Resend` `Vercel` `Vitest` `Playwright`
-
-<sub>Source is private for now.</sub>
+`Kotlin` `Android` `Room`
 
 ## Earlier experiments
 
